@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manage Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="popup-page">
+
+    <div class="popup">
+        <h2 id="formTitle">Add New Product</h2>
+
+        <form id="productForm">
+
+            <input type="text" id="name"
+                   placeholder="Product Name" required>
+
+            <input type="number" id="price"
+                   placeholder="Product Price" required>
+
+            <textarea id="description"
+                      placeholder="Product Description"
+                      required></textarea>
+
+            <label>Upload Product Image</label>
+            <input type="file" id="image" accept="image/*">
+
+            <button type="submit" id="submitBtn">
+                Add Product
+            </button>
+
+        </form>
+
+        <p id="message"></p>
+
+        <a href="products.html" class="view-link">
+            View All Products →
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
